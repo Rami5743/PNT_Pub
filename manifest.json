@@ -201,7 +201,20 @@
         "en": "videos/en/10-factorial.mp4"
       },
       "duration": 33.017,
-      "start": 299.534
+      "start": 299.534,
+      "alts": [
+        {
+          "id": "10-factorial.avo",
+          "number": 10,
+          "title": "בקול המרצה",
+          "titles": {
+            "he": "בקול המרצה",
+            "en": "In the presenter's voice (Hebrew audio)"
+          },
+          "file": "videos/10-factorial.avo.mp4",
+          "duration": 33.317
+        }
+      ]
     },
     {
       "id": "11-taking-logs",
@@ -217,7 +230,20 @@
         "en": "videos/en/11-taking-logs.mp4"
       },
       "duration": 40.75,
-      "start": 332.551
+      "start": 332.551,
+      "alts": [
+        {
+          "id": "11-taking-logs.avo",
+          "number": 11,
+          "title": "בקול המרצה",
+          "titles": {
+            "he": "בקול המרצה",
+            "en": "In the presenter's voice (Hebrew audio)"
+          },
+          "file": "videos/11-taking-logs.avo.mp4",
+          "duration": 40.033
+        }
+      ]
     },
     {
       "id": "12-mertens",
@@ -233,7 +259,31 @@
         "en": "videos/en/12-mertens.mp4"
       },
       "duration": 38.5,
-      "start": 373.301
+      "start": 373.301,
+      "alts": [
+        {
+          "id": "12-mertens.avo",
+          "number": 12,
+          "title": "בקול המרצה (הקלטה 1)",
+          "titles": {
+            "he": "בקול המרצה (הקלטה 1)",
+            "en": "In the presenter's voice, take 1 (Hebrew audio)"
+          },
+          "file": "videos/12-mertens.avo.mp4",
+          "duration": 38.533
+        },
+        {
+          "id": "12-mertens.avo2",
+          "number": 12,
+          "title": "בקול המרצה (הקלטה 2)",
+          "titles": {
+            "he": "בקול המרצה (הקלטה 2)",
+            "en": "In the presenter's voice, take 2 (Hebrew audio)"
+          },
+          "file": "videos/12-mertens.avo2.mp4",
+          "duration": 38.067
+        }
+      ]
     },
     {
       "id": "13-harmonic",
@@ -249,7 +299,20 @@
         "en": "videos/en/13-harmonic.mp4"
       },
       "duration": 65.967,
-      "start": 411.801
+      "start": 411.801,
+      "alts": [
+        {
+          "id": "13-harmonic.avo",
+          "number": 13,
+          "title": "בקול המרצה",
+          "titles": {
+            "he": "בקול המרצה",
+            "en": "In the presenter's voice (Hebrew audio)"
+          },
+          "file": "videos/13-harmonic.avo.mp4",
+          "duration": 64.667
+        }
+      ]
     },
     {
       "id": "14-weak-pnt",

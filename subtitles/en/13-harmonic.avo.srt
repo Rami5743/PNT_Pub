@@ -1,0 +1,79 @@
+1
+00:00:00,800 --> 00:00:05,072
+But how is this related to
+the Prime Number Theorem?
+
+2
+00:00:05,222 --> 00:00:07,473
+Let's go back to the inexact form.
+
+3
+00:00:07,623 --> 00:00:09,628
+There's an ln(n) here.
+
+4
+00:00:09,778 --> 00:00:13,221
+You surely know another series like this.
+
+5
+00:00:13,371 --> 00:00:15,712
+It's the harmonic series.
+
+6
+00:00:15,862 --> 00:00:17,826
+So what did we get?
+
+7
+00:00:17,976 --> 00:00:20,172
+So summing over all natural numbers
+
+8
+00:00:20,322 --> 00:00:23,120
+is like summing over the primes only,
+
+9
+00:00:23,270 --> 00:00:26,426
+but giving each prime p the weight ln(p).
+
+10
+00:00:26,576 --> 00:00:32,662
+As if the primes around p were ln(p)
+times sparser than the integers,
+
+11
+00:00:32,812 --> 00:00:37,528
+and so they have to be counted with more
+weight to balance their contribution.
+
+12
+00:00:37,678 --> 00:00:42,515
+But this is exactly what the
+Prime Number Theorem says.
+
+13
+00:00:42,674 --> 00:00:47,261
+Well, this doesn't really
+prove the Prime Number Theorem,
+
+14
+00:00:47,411 --> 00:00:49,581
+since it only tells us about averages.
+
+15
+00:00:49,731 --> 00:00:53,516
+There could be regions with
+significantly fewer primes,
+
+16
+00:00:53,666 --> 00:00:56,442
+and regions with significantly more.
+
+17
+00:00:56,592 --> 00:00:59,142
+But it gives us a sense of it.
+
+18
+00:00:59,292 --> 00:01:04,387
+In fact, it yields the following weak
+version of the Prime Number Theorem:
+

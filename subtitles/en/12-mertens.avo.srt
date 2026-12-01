@@ -1,0 +1,49 @@
+1
+00:00:00,800 --> 00:00:03,072
+What about the other side?
+
+2
+00:00:03,222 --> 00:00:07,325
+A factorial is a product,
+so again its log is a sum.
+
+3
+00:00:07,475 --> 00:00:09,493
+This sum is not so easy to compute,
+
+4
+00:00:09,643 --> 00:00:12,251
+but we can approximate it well.
+
+5
+00:00:12,401 --> 00:00:16,805
+The point is that for 99%
+of the numbers up to n
+
+6
+00:00:16,955 --> 00:00:19,911
+the log is roughly log n.
+
+7
+00:00:20,061 --> 00:00:23,751
+So, quite accurately,
+we can replace it with n ln(n).
+
+8
+00:00:23,901 --> 00:00:26,475
+Now we can cancel n.
+
+9
+00:00:26,625 --> 00:00:32,261
+We got an inexact formula for the
+sum of ln p/p over the primes.
+
+10
+00:00:32,411 --> 00:00:36,571
+And if we work hard enough,
+we can bound its error.
+
+11
+00:00:36,721 --> 00:00:38,248
+This is Mertens' theorem.
+

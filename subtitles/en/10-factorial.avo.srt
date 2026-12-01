@@ -1,0 +1,44 @@
+1
+00:00:00,800 --> 00:00:03,742
+Let's look at the number n!
+
+2
+00:00:03,892 --> 00:00:07,131
+and try to factor it.
+
+3
+00:00:07,281 --> 00:00:10,230
+How many times does 2 appear in it?
+
+4
+00:00:10,380 --> 00:00:12,274
+That's fairly easy:
+
+5
+00:00:12,424 --> 00:00:15,448
+once for every even number up to n,
+
+6
+00:00:15,598 --> 00:00:19,122
+once more for every number divisible by 4,
+
+7
+00:00:19,272 --> 00:00:21,103
+and so on.
+
+8
+00:00:21,253 --> 00:00:24,358
+What about 3? It's similar,
+
+9
+00:00:24,508 --> 00:00:27,752
+and so on for all the primes up to n.
+
+10
+00:00:27,902 --> 00:00:29,774
+Writing it this way is cumbersome,
+
+11
+00:00:29,924 --> 00:00:33,029
+so we'll use product and sum notation.
+
