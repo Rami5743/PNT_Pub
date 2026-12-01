@@ -33,7 +33,20 @@
         "en": "videos/en/01-a-large-number.mp4"
       },
       "duration": 50.967,
-      "start": 0.0
+      "start": 0.0,
+      "alts": [
+        {
+          "id": "01-a-large-number.avo",
+          "number": 1,
+          "title": "עם המרצה",
+          "titles": {
+            "he": "עם המרצה",
+            "en": "With the presenter (Hebrew audio)"
+          },
+          "file": "videos/01-a-large-number.avo.mp4",
+          "duration": 50.1
+        }
+      ]
     },
     {
       "id": "02-counting",

@@ -114,6 +114,9 @@
   nav .time { color: var(--muted); font-size: 0.85rem; font-variant-numeric: tabular-nums; direction: ltr; }
   nav .full { font-weight: 600; border-bottom: 1px solid var(--line); border-radius: 4px 4px 0 0; margin-bottom: 4px; }
   nav .hint { color: var(--muted); font-size: 0.8rem; padding: 4px 10px 8px; }
+  nav button.alt { padding-inline-start: 34px; font-size: 0.88rem; opacity: 0.9; }
+  nav button.alt .num::before { content: "\21B3"; margin-inline-end: 4px; }
+  .bar .toggle { display: inline-flex; align-items: center; gap: 6px; cursor: pointer; }
   .error { color: #e08a7a; }
 </style>
 <script async src="https://rami5743.github.io/count.js"></script>
@@ -139,6 +142,7 @@
       <h2 id="now-title"></h2>
       <label for="subs" id="subs-label">כתוביות</label>
       <select id="subs"><option value="">ללא</option></select>
+      <label class="toggle"><input type="checkbox" id="subtop"> <span id="subtop-label">כתוביות למעלה</span></label>
     </div>
     <div class="downloads" id="downloads"></div>
   </section>
@@ -157,10 +161,10 @@
 
   var root = document.documentElement;
   var UI = {
-    he: { dir: "rtl", subs: "כתוביות", none: "ללא", videos: "סרטונים",
+    he: { dir: "rtl", subs: "כתוביות", none: "ללא", videos: "סרטונים", subtop: "כתוביות למעלה",
           scenes: "הסצנות, כל אחת כסרטון נפרד:", download: "הורדת הסרטון",
           subsFile: "כתוביות", error: "לא ניתן לטעון את רשימת הסרטונים (manifest.json)." },
-    en: { dir: "ltr", subs: "Subtitles", none: "None", videos: "Videos",
+    en: { dir: "ltr", subtop: "Subtitles at the top", subs: "Subtitles", none: "None", videos: "Videos",
           scenes: "The scenes, each as a separate video:", download: "Download the video",
           subsFile: "Subtitles", error: "Could not load the list of videos (manifest.json)." }
   };
@@ -212,6 +216,27 @@
     return manifest.languages.filter(function (l) { return l.code === code; })[0];
   }
 
+  // Subtitles at the top edge of the picture, if the viewer asks (remembered).
+  var subTop = false;
+  try { subTop = localStorage.getItem("subtop") === "1"; } catch (e) {}
+  var subTopBox = document.getElementById("subtop");
+  subTopBox.checked = subTop;
+  function applyPosition() {
+    for (var i = 0; i < video.textTracks.length; i++) {
+      var cues = video.textTracks[i].cues;
+      if (!cues) continue;
+      for (var j = 0; j < cues.length; j++) {
+        cues[j].snapToLines = true;
+        cues[j].line = subTop ? 0 : "auto";
+      }
+    }
+  }
+  subTopBox.addEventListener("change", function () {
+    subTop = subTopBox.checked;
+    try { localStorage.setItem("subtop", subTop ? "1" : "0"); } catch (e) {}
+    applyPosition();
+  });
+
   // Show the chosen language's track, hide the others.
   function applySubtitleChoice() {
     var chosen = subsSelect.value;
@@ -219,6 +244,7 @@
       var t = video.textTracks[i];
       t.mode = t.language === chosen ? "showing" : "disabled";
     }
+    applyPosition();
   }
 
   function play(entry, startAt, autoplay) {
@@ -256,6 +282,7 @@
         track.srclang = f.lang.code;
         track.label = f.lang.label;
         track.src = f.url;
+        track.addEventListener("load", applyPosition);
         video.appendChild(track);
         var opt = document.createElement("option");
         opt.value = f.lang.code;
@@ -302,6 +329,7 @@
       b.setAttribute("aria-pressed", b.dataset.set === lang ? "true" : "false");
     });
     document.getElementById("subs-label").textContent = t("subs");
+    document.getElementById("subtop-label").textContent = t("subtop");
     subsSelect.options[0].textContent = t("none");
     list.setAttribute("aria-label", t("videos"));
     if (manifest) {
@@ -361,6 +389,10 @@
     list.appendChild(hint);
     manifest.scenes.forEach(function (scene) {
       list.appendChild(button(scene, "", function () { play(scene, 0, true); }));
+      // other versions of the scene, offered beside it
+      (scene.alts || []).forEach(function (alt) {
+        list.appendChild(button(alt, "alt", function () { play(alt, 0, true); }));
+      });
     });
 
     subsSelect.addEventListener("change", function () {
