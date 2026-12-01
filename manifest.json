@@ -38,13 +38,24 @@
         {
           "id": "01-a-large-number.avo",
           "number": 1,
-          "title": "עם המרצה",
+          "title": "עם המרצה (הקלטה 1)",
           "titles": {
-            "he": "עם המרצה",
-            "en": "With the presenter (Hebrew audio)"
+            "he": "עם המרצה (הקלטה 1)",
+            "en": "With the presenter, take 1 (Hebrew audio)"
           },
           "file": "videos/01-a-large-number.avo.mp4",
-          "duration": 50.1
+          "duration": 50.024
+        },
+        {
+          "id": "01-a-large-number.avo2",
+          "number": 1,
+          "title": "עם המרצה (הקלטה 2)",
+          "titles": {
+            "he": "עם המרצה (הקלטה 2)",
+            "en": "With the presenter, take 2 (Hebrew audio)"
+          },
+          "file": "videos/01-a-large-number.avo2.mp4",
+          "duration": 50.282
         }
       ]
     },

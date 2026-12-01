@@ -1,0 +1,65 @@
+1
+00:00:00,800 --> 00:00:02,694
+Take a large number.
+
+2
+00:00:02,844 --> 00:00:05,112
+For example, ten thousand.
+
+3
+00:00:05,262 --> 00:00:07,628
+What is the chance that it is prime?
+
+4
+00:00:07,778 --> 00:00:09,926
+Well, you probably answered 0.
+
+5
+00:00:10,076 --> 00:00:13,593
+I asked a silly question,
+so I got a silly answer.
+
+6
+00:00:13,743 --> 00:00:16,942
+Ten thousand is not prime.
+
+7
+00:00:17,092 --> 00:00:19,213
+So let me try again.
+
+8
+00:00:19,363 --> 00:00:21,922
+Take a random number around ten thousand:
+
+9
+00:00:22,072 --> 00:00:25,112
+what is the chance that it is prime?
+
+10
+00:00:25,262 --> 00:00:27,847
+Well, that's not well-posed either.
+
+11
+00:00:27,997 --> 00:00:32,477
+What does "around" mean?
+And what does "random" mean?
+
+12
+00:00:32,627 --> 00:00:35,173
+So let's define it more precisely.
+
+13
+00:00:35,323 --> 00:00:41,380
+We draw a number at most one percent
+of ten thousand away from it,
+
+14
+00:00:41,530 --> 00:00:47,230
+and we do it so that all these numbers
+are equally likely to be chosen.
+
+15
+00:00:47,395 --> 00:00:49,983
+We ask:
+what is the probability that it is prime?
+
