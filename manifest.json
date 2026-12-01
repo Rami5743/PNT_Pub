@@ -73,7 +73,20 @@
         "en": "videos/en/02-counting.mp4"
       },
       "duration": 22.85,
-      "start": 50.967
+      "start": 50.967,
+      "alts": [
+        {
+          "id": "02-counting.avo",
+          "number": 2,
+          "title": "בקול המרצה",
+          "titles": {
+            "he": "בקול המרצה",
+            "en": "In the presenter's voice (Hebrew audio)"
+          },
+          "file": "videos/02-counting.avo.mp4",
+          "duration": 21.583
+        }
+      ]
     },
     {
       "id": "03-sliding-window",
@@ -89,7 +102,31 @@
         "en": "videos/en/03-sliding-window.mp4"
       },
       "duration": 39.5,
-      "start": 73.817
+      "start": 73.817,
+      "alts": [
+        {
+          "id": "03-sliding-window.avo",
+          "number": 3,
+          "title": "בקול המרצה (הקלטה 1)",
+          "titles": {
+            "he": "בקול המרצה (הקלטה 1)",
+            "en": "In the presenter's voice, take 1 (Hebrew audio)"
+          },
+          "file": "videos/03-sliding-window.avo.mp4",
+          "duration": 38.55
+        },
+        {
+          "id": "03-sliding-window.avo2",
+          "number": 3,
+          "title": "בקול המרצה (הקלטה 2)",
+          "titles": {
+            "he": "בקול המרצה (הקלטה 2)",
+            "en": "In the presenter's voice, take 2 (Hebrew audio)"
+          },
+          "file": "videos/03-sliding-window.avo2.mp4",
+          "duration": 37.6
+        }
+      ]
     },
     {
       "id": "04-rarity",
@@ -105,7 +142,20 @@
         "en": "videos/en/04-rarity.mp4"
       },
       "duration": 24.05,
-      "start": 113.317
+      "start": 113.317,
+      "alts": [
+        {
+          "id": "04-rarity.avo",
+          "number": 4,
+          "title": "בקול המרצה",
+          "titles": {
+            "he": "בקול המרצה",
+            "en": "In the presenter's voice (Hebrew audio)"
+          },
+          "file": "videos/04-rarity.avo.mp4",
+          "duration": 23.433
+        }
+      ]
     },
     {
       "id": "05-log-scale",
@@ -121,7 +171,20 @@
         "en": "videos/en/05-log-scale.mp4"
       },
       "duration": 22.8,
-      "start": 137.367
+      "start": 137.367,
+      "alts": [
+        {
+          "id": "05-log-scale.avo",
+          "number": 5,
+          "title": "בקול המרצה",
+          "titles": {
+            "he": "בקול המרצה",
+            "en": "In the presenter's voice (Hebrew audio)"
+          },
+          "file": "videos/05-log-scale.avo.mp4",
+          "duration": 23.8
+        }
+      ]
     },
     {
       "id": "06-other-percents",
@@ -137,7 +200,20 @@
         "en": "videos/en/06-other-percents.mp4"
       },
       "duration": 13.567,
-      "start": 160.167
+      "start": 160.167,
+      "alts": [
+        {
+          "id": "06-other-percents.avo",
+          "number": 6,
+          "title": "בקול המרצה",
+          "titles": {
+            "he": "בקול המרצה",
+            "en": "In the presenter's voice (Hebrew audio)"
+          },
+          "file": "videos/06-other-percents.avo.mp4",
+          "duration": 13.95
+        }
+      ]
     },
     {
       "id": "07-the-limit",
@@ -153,7 +229,20 @@
         "en": "videos/en/07-the-limit.mp4"
       },
       "duration": 59.633,
-      "start": 173.734
+      "start": 173.734,
+      "alts": [
+        {
+          "id": "07-the-limit.avo",
+          "number": 7,
+          "title": "בקול המרצה",
+          "titles": {
+            "he": "בקול המרצה",
+            "en": "In the presenter's voice (Hebrew audio)"
+          },
+          "file": "videos/07-the-limit.avo.mp4",
+          "duration": 59.483
+        }
+      ]
     },
     {
       "id": "08-history",
@@ -169,7 +258,31 @@
         "en": "videos/en/08-history.mp4"
       },
       "duration": 42.717,
-      "start": 233.367
+      "start": 233.367,
+      "alts": [
+        {
+          "id": "08-history.avo",
+          "number": 8,
+          "title": "בקול המרצה (הקלטה 1)",
+          "titles": {
+            "he": "בקול המרצה (הקלטה 1)",
+            "en": "In the presenter's voice, take 1 (Hebrew audio)"
+          },
+          "file": "videos/08-history.avo.mp4",
+          "duration": 41.316
+        },
+        {
+          "id": "08-history.avo2",
+          "number": 8,
+          "title": "בקול המרצה (הקלטה 2)",
+          "titles": {
+            "he": "בקול המרצה (הקלטה 2)",
+            "en": "In the presenter's voice, take 2 (Hebrew audio)"
+          },
+          "file": "videos/08-history.avo2.mp4",
+          "duration": 41.6
+        }
+      ]
     },
     {
       "id": "09-the-plan",
@@ -185,7 +298,31 @@
         "en": "videos/en/09-the-plan.mp4"
       },
       "duration": 23.45,
-      "start": 276.084
+      "start": 276.084,
+      "alts": [
+        {
+          "id": "09-the-plan.avo",
+          "number": 9,
+          "title": "בקול המרצה (הקלטה 1)",
+          "titles": {
+            "he": "בקול המרצה (הקלטה 1)",
+            "en": "In the presenter's voice, take 1 (Hebrew audio)"
+          },
+          "file": "videos/09-the-plan.avo.mp4",
+          "duration": 24.133
+        },
+        {
+          "id": "09-the-plan.avo2",
+          "number": 9,
+          "title": "בקול המרצה (הקלטה 2)",
+          "titles": {
+            "he": "בקול המרצה (הקלטה 2)",
+            "en": "In the presenter's voice, take 2 (Hebrew audio)"
+          },
+          "file": "videos/09-the-plan.avo2.mp4",
+          "duration": 23.733
+        }
+      ]
     },
     {
       "id": "10-factorial",
@@ -281,7 +418,7 @@
             "en": "In the presenter's voice, take 2 (Hebrew audio)"
           },
           "file": "videos/12-mertens.avo2.mp4",
-          "duration": 38.067
+          "duration": 38.083
         }
       ]
     },
@@ -310,7 +447,7 @@
             "en": "In the presenter's voice (Hebrew audio)"
           },
           "file": "videos/13-harmonic.avo.mp4",
-          "duration": 64.667
+          "duration": 64.683
         }
       ]
     },
@@ -328,7 +465,31 @@
         "en": "videos/en/14-weak-pnt.mp4"
       },
       "duration": 22.833,
-      "start": 477.768
+      "start": 477.768,
+      "alts": [
+        {
+          "id": "14-weak-pnt.avo",
+          "number": 14,
+          "title": "בקול המרצה (הקלטה 1)",
+          "titles": {
+            "he": "בקול המרצה (הקלטה 1)",
+            "en": "In the presenter's voice, take 1 (Hebrew audio)"
+          },
+          "file": "videos/14-weak-pnt.avo.mp4",
+          "duration": 23.717
+        },
+        {
+          "id": "14-weak-pnt.avo2",
+          "number": 14,
+          "title": "בקול המרצה (הקלטה 2)",
+          "titles": {
+            "he": "בקול המרצה (הקלטה 2)",
+            "en": "In the presenter's voice, take 2 (Hebrew audio)"
+          },
+          "file": "videos/14-weak-pnt.avo2.mp4",
+          "duration": 24.367
+        }
+      ]
     },
     {
       "id": "15-what-next",

@@ -1,0 +1,46 @@
+1
+00:00:00,800 --> 00:00:05,204
+Gauss and Legendre conjectured this,
+in a slightly different form,
+
+2
+00:00:05,354 --> 00:00:09,682
+and Hadamard and de la
+Vallée Poussin proved it.
+
+3
+00:00:09,832 --> 00:00:13,042
+It is called the Prime Number Theorem,
+
+4
+00:00:13,192 --> 00:00:15,488
+and it is the subject of this video.
+
+5
+00:00:15,638 --> 00:00:20,872
+Before the full proof,
+Chebyshev proved a weaker version,
+
+6
+00:00:21,022 --> 00:00:23,311
+bounding the ratio from above and below
+
+7
+00:00:23,311 --> 00:00:25,534
+but the limit is not found,
+
+8
+00:00:25,684 --> 00:00:29,178
+and it fails for percentages
+that are too small.
+
+9
+00:00:29,328 --> 00:00:35,648
+Later, Riemann developed a revolutionary
+strategy for such problems.
+
+10
+00:00:35,798 --> 00:00:41,306
+This strategy finally solved the problem,
+and led to much fascinating mathematics.
+

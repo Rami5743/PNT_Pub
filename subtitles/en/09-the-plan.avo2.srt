@@ -1,0 +1,30 @@
+1
+00:00:00,800 --> 00:00:04,135
+We won't prove the theorem now.
+
+2
+00:00:04,285 --> 00:00:08,209
+Nor will we tell you about
+Riemann's revolutionary ideas.
+
+3
+00:00:08,359 --> 00:00:10,846
+We won't even explain Chebyshev's proof,
+
+4
+00:00:10,846 --> 00:00:13,864
+although it isn't complicated.
+
+5
+00:00:14,014 --> 00:00:16,674
+Instead, we'll prove a theorem of Mertens
+
+6
+00:00:16,824 --> 00:00:18,829
+which doesn't imply it,
+
+7
+00:00:18,979 --> 00:00:23,439
+but certainly makes a convincing
+case that it should be true.
+

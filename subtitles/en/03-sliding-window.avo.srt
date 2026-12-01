@@ -1,0 +1,45 @@
+1
+00:00:00,800 --> 00:00:04,177
+Let's ask this question for many numbers.
+
+2
+00:00:04,327 --> 00:00:07,359
+Here too,
+it's not hard to do with a computer.
+
+3
+00:00:07,509 --> 00:00:09,791
+We run over all the numbers in this range,
+
+4
+00:00:09,941 --> 00:00:15,979
+and for each one we compute the share
+of primes within one percent of it.
+
+5
+00:00:16,129 --> 00:00:21,426
+We get a graph of the chance that a
+number within one percent of n is prime,
+
+6
+00:00:21,576 --> 00:00:23,114
+as a function of n.
+
+7
+00:00:23,264 --> 00:00:27,406
+Let's call this function p₁%(n).
+
+8
+00:00:27,556 --> 00:00:29,215
+We don't expect an exact formula for it,
+
+9
+00:00:29,215 --> 00:00:34,603
+just as we don't expect an
+informative formula for the primes.
+
+10
+00:00:34,753 --> 00:00:38,262
+But we can try to
+understand how it behaves.
+

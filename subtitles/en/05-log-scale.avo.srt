@@ -1,0 +1,27 @@
+1
+00:00:00,800 --> 00:00:03,867
+Let's switch to a logarithmic scale.
+
+2
+00:00:04,017 --> 00:00:06,319
+We see a clear pattern here:
+
+3
+00:00:06,469 --> 00:00:11,084
+to a very good approximation,
+it is a linear function of the logarithm.
+
+4
+00:00:11,234 --> 00:00:13,479
+Let's check which one.
+
+5
+00:00:13,629 --> 00:00:21,002
+Again, a computer shows that the natural
+logarithm approximates r₁%(n) well,
+
+6
+00:00:21,306 --> 00:00:23,500
+at least in the range
+where we can compute.
+
