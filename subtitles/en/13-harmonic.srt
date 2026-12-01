@@ -46,34 +46,34 @@ and so they have to be counted with more
 weight to balance their contribution.
 
 12
-00:00:37,884 --> 00:00:41,994
+00:00:37,884 --> 00:00:41,975
 But this is exactly what the
 Prime Number Theorem says.
 
 13
-00:00:42,444 --> 00:00:46,844
+00:00:42,425 --> 00:00:46,825
 Well, this doesn't really
 prove the Prime Number Theorem,
 
 14
-00:00:47,094 --> 00:00:49,494
+00:00:47,075 --> 00:00:49,475
 since it only tells us about averages.
 
 15
-00:00:49,944 --> 00:00:54,344
+00:00:49,925 --> 00:00:54,325
 There could be regions with
 significantly fewer primes,
 
 16
-00:00:54,594 --> 00:00:56,605
+00:00:54,575 --> 00:00:56,586
 and regions with significantly more.
 
 17
-00:00:57,055 --> 00:00:59,055
+00:00:57,036 --> 00:00:59,036
 But it gives us a sense of it.
 
 18
-00:00:59,505 --> 00:01:05,905
+00:00:59,486 --> 00:01:05,886
 In fact, it yields the following weak
 version of the Prime Number Theorem:
 

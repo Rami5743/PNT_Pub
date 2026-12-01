@@ -16,15 +16,19 @@ and its connection to Riemann's zeta
 function and the Riemann Hypothesis?
 
 5
-00:00:13,226 --> 00:00:18,006
+00:00:13,226 --> 00:00:16,026
+Mertens' theorem, with all the details?
+
+6
+00:00:16,476 --> 00:00:21,256
 Maybe a fun heuristic for why
 the theorem should be true?
 
-6
-00:00:18,456 --> 00:00:20,656
+7
+00:00:21,706 --> 00:00:23,906
 Or maybe something else entirely?
 
-7
-00:00:21,106 --> 00:00:22,906
+8
+00:00:24,356 --> 00:00:26,156
 Tell me in the comments.
 

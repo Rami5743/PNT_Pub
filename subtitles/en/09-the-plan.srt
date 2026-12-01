@@ -24,7 +24,7 @@ Instead, we'll prove a theorem of Mertens
 which doesn't imply it,
 
 7
-00:00:18,828 --> 00:00:21,168
+00:00:18,828 --> 00:00:21,102
 but certainly makes a convincing
 case that it should be true.
 

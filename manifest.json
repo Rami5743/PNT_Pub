@@ -16,7 +16,7 @@
       "he": "videos/pnt-intro.mp4",
       "en": "videos/en/pnt-intro.mp4"
     },
-    "duration": 524.754
+    "duration": 529.338
   },
   "scenes": [
     {
@@ -160,7 +160,7 @@
         "he": "videos/09-the-plan.mp4",
         "en": "videos/en/09-the-plan.mp4"
       },
-      "duration": 23.55,
+      "duration": 23.45,
       "start": 276.084
     },
     {
@@ -176,8 +176,8 @@
         "he": "videos/10-factorial.mp4",
         "en": "videos/en/10-factorial.mp4"
       },
-      "duration": 32.95,
-      "start": 299.634
+      "duration": 33.017,
+      "start": 299.534
     },
     {
       "id": "11-taking-logs",
@@ -192,8 +192,8 @@
         "he": "videos/11-taking-logs.mp4",
         "en": "videos/en/11-taking-logs.mp4"
       },
-      "duration": 40.667,
-      "start": 332.584
+      "duration": 40.75,
+      "start": 332.551
     },
     {
       "id": "12-mertens",
@@ -208,8 +208,8 @@
         "he": "videos/12-mertens.mp4",
         "en": "videos/en/12-mertens.mp4"
       },
-      "duration": 38.517,
-      "start": 373.251
+      "duration": 38.5,
+      "start": 373.301
     },
     {
       "id": "13-harmonic",
@@ -224,8 +224,8 @@
         "he": "videos/13-harmonic.mp4",
         "en": "videos/en/13-harmonic.mp4"
       },
-      "duration": 65.983,
-      "start": 411.768
+      "duration": 65.967,
+      "start": 411.801
     },
     {
       "id": "14-weak-pnt",
@@ -240,8 +240,8 @@
         "he": "videos/14-weak-pnt.mp4",
         "en": "videos/en/14-weak-pnt.mp4"
       },
-      "duration": 21.583,
-      "start": 477.751
+      "duration": 22.833,
+      "start": 477.768
     },
     {
       "id": "15-what-next",
@@ -256,8 +256,8 @@
         "he": "videos/15-what-next.mp4",
         "en": "videos/en/15-what-next.mp4"
       },
-      "duration": 25.4,
-      "start": 499.334
+      "duration": 28.717,
+      "start": 500.601
     }
   ],
   "languages": [

@@ -22,6 +22,6 @@ it easily follows that the harmonic
 series is about a times Mertens' series,
 
 6
-00:00:19,359 --> 00:00:19,530
+00:00:19,359 --> 00:00:20,909
 contradicting Mertens' theorem.
 
