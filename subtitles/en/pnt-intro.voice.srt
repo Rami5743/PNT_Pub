@@ -1,0 +1,643 @@
+1
+00:00:00,800 --> 00:00:02,694
+Take a large number.
+
+2
+00:00:02,844 --> 00:00:05,112
+For example, ten thousand.
+
+3
+00:00:05,262 --> 00:00:07,628
+What is the chance that it is prime?
+
+4
+00:00:07,778 --> 00:00:09,926
+Well, you probably answered 0.
+
+5
+00:00:10,076 --> 00:00:13,593
+I asked a silly question,
+so I got a silly answer.
+
+6
+00:00:13,743 --> 00:00:16,942
+Ten thousand is not prime.
+
+7
+00:00:17,092 --> 00:00:19,213
+So let me try again.
+
+8
+00:00:19,363 --> 00:00:21,922
+Take a random number around ten thousand:
+
+9
+00:00:22,072 --> 00:00:25,112
+what is the chance that it is prime?
+
+10
+00:00:25,262 --> 00:00:27,847
+Well, that's not well-posed either.
+
+11
+00:00:27,997 --> 00:00:32,477
+What does "around" mean?
+And what does "random" mean?
+
+12
+00:00:32,627 --> 00:00:35,173
+So let's define it more precisely.
+
+13
+00:00:35,323 --> 00:00:41,380
+We draw a number at most one percent
+of ten thousand away from it,
+
+14
+00:00:41,530 --> 00:00:47,230
+and we do it so that all these numbers
+are equally likely to be chosen.
+
+15
+00:00:47,395 --> 00:00:49,983
+We ask:
+what is the probability that it is prime?
+
+16
+00:00:51,082 --> 00:00:54,268
+We have a computer,
+so this is not a hard question.
+
+17
+00:00:54,418 --> 00:00:58,841
+We just need to count how many
+primes there are in this range
+
+18
+00:00:58,991 --> 00:01:02,036
+and divide by the size of the range.
+
+19
+00:01:02,186 --> 00:01:03,933
+Well, we got an answer.
+
+20
+00:01:04,083 --> 00:01:07,199
+This wasn't a very
+informative question either...
+
+21
+00:01:07,349 --> 00:01:10,798
+We asked about a specific number
+and got a specific answer.
+
+22
+00:01:11,541 --> 00:01:14,577
+Let's ask this question for many numbers.
+
+23
+00:01:14,727 --> 00:01:17,622
+Here too,
+it's not hard to do with a computer.
+
+24
+00:01:17,772 --> 00:01:20,156
+We run over all the numbers in this range,
+
+25
+00:01:20,306 --> 00:01:25,750
+and for each one we compute the share
+of primes within one percent of it.
+
+26
+00:01:25,900 --> 00:01:29,324
+We get a graph of the chance that a
+number within one percent of n is prime,
+
+27
+00:01:29,324 --> 00:01:31,892
+as a function of n.
+
+28
+00:01:32,042 --> 00:01:35,764
+Let's call this function p₁%(n).
+
+29
+00:01:35,914 --> 00:01:38,706
+We don't expect an exact formula for it,
+
+30
+00:01:38,856 --> 00:01:43,482
+just as we don't expect an
+informative formula for the primes.
+
+31
+00:01:43,632 --> 00:01:45,937
+But we can try to
+understand how it behaves.
+
+32
+00:01:46,924 --> 00:01:49,348
+We see in the graph
+that it is quite small.
+
+33
+00:01:49,498 --> 00:01:52,552
+It's a bit hard to see
+things about small numbers.
+
+34
+00:01:52,702 --> 00:01:57,039
+So instead we'll talk about 1/p₁%(n).
+
+35
+00:01:57,189 --> 00:02:00,791
+Let's call this function r₁%(n),
+
+36
+00:02:00,941 --> 00:02:04,768
+the "rarity" of the primes around n.
+
+37
+00:02:04,918 --> 00:02:08,043
+We see that this function increases,
+but rather slowly.
+
+38
+00:02:09,008 --> 00:02:12,075
+Let's switch to a logarithmic scale.
+
+39
+00:02:12,225 --> 00:02:14,527
+We see a clear pattern here:
+
+40
+00:02:14,677 --> 00:02:18,721
+to a very good approximation,
+it is a linear function of the logarithm.
+
+41
+00:02:18,871 --> 00:02:20,799
+Let's check which one.
+
+42
+00:02:20,949 --> 00:02:27,553
+Again, a computer shows that the natural
+logarithm approximates r₁%(n) well,
+
+43
+00:02:27,857 --> 00:02:30,051
+at least in the range
+where we can compute.
+
+44
+00:02:30,976 --> 00:02:34,332
+The choice of one percent
+was rather arbitrary.
+
+45
+00:02:34,482 --> 00:02:38,112
+We can choose any other percentage
+and get a similar result.
+
+46
+00:02:38,262 --> 00:02:40,836
+A 5% window
+
+47
+00:02:40,986 --> 00:02:43,019
+A 20% window
+
+48
+00:02:43,975 --> 00:02:45,659
+This looks great on the graph,
+
+49
+00:02:45,809 --> 00:02:50,518
+but how do we know it is a real
+phenomenon that goes on to infinity,
+
+50
+00:02:50,668 --> 00:02:55,201
+and not something that only looks right in
+the picture and in the range we checked?
+
+51
+00:02:55,351 --> 00:02:57,125
+How do we prove it?
+
+52
+00:02:57,275 --> 00:03:01,255
+And come to think of it,
+what on earth do we need to prove here?
+
+53
+00:03:01,491 --> 00:03:04,656
+Well, the last question
+is fairly easy to answer.
+
+54
+00:03:04,806 --> 00:03:08,865
+We want to compare our
+function with ln(n).
+
+55
+00:03:09,015 --> 00:03:13,114
+One way to do this is to
+divide one by the other,
+
+56
+00:03:13,264 --> 00:03:16,982
+and we want to say that this
+ratio is very close to 1.
+
+57
+00:03:17,132 --> 00:03:21,360
+Of course, when n is small,
+our statistics are not very good yet,
+
+58
+00:03:21,510 --> 00:03:24,152
+and there can be a deviation.
+
+59
+00:03:24,302 --> 00:03:28,147
+But as n grows,
+the deviation tends to vanish.
+
+60
+00:03:28,297 --> 00:03:31,012
+That's what limits were invented for.
+
+61
+00:03:31,162 --> 00:03:35,816
+So our claim is really
+that the limit is 1.
+
+62
+00:03:35,966 --> 00:03:38,537
+And as we said,
+any other percentage works too.
+
+63
+00:03:39,649 --> 00:03:44,053
+Gauss and Legendre conjectured this,
+in a slightly different form,
+
+64
+00:03:44,203 --> 00:03:48,112
+and Hadamard and de la
+Vallée Poussin proved it.
+
+65
+00:03:48,262 --> 00:03:51,472
+It is called the Prime Number Theorem,
+
+66
+00:03:51,622 --> 00:03:53,918
+and it is the subject of this video.
+
+67
+00:03:54,068 --> 00:03:59,302
+Before the full proof,
+Chebyshev proved a weaker version,
+
+68
+00:03:59,452 --> 00:04:01,741
+bounding the ratio from above and below
+
+69
+00:04:01,741 --> 00:04:03,964
+but the limit is not found,
+
+70
+00:04:04,114 --> 00:04:07,124
+and it fails for percentages
+that are too small.
+
+71
+00:04:07,274 --> 00:04:13,594
+Later, Riemann developed a revolutionary
+strategy for such problems.
+
+72
+00:04:13,744 --> 00:04:19,252
+This strategy finally solved the problem,
+and led to much fascinating mathematics.
+
+73
+00:04:20,349 --> 00:04:23,232
+We won't prove the theorem now.
+
+74
+00:04:23,382 --> 00:04:27,235
+Nor will we tell you about
+Riemann's revolutionary ideas.
+
+75
+00:04:27,385 --> 00:04:29,872
+We won't even explain Chebyshev's proof,
+
+76
+00:04:29,872 --> 00:04:32,573
+although it isn't complicated.
+
+77
+00:04:32,723 --> 00:04:35,383
+Instead, we'll prove a theorem of Mertens
+
+78
+00:04:35,533 --> 00:04:37,538
+which doesn't imply it,
+
+79
+00:04:37,688 --> 00:04:42,126
+but certainly makes a convincing
+case that it should be true.
+
+80
+00:04:42,860 --> 00:04:45,721
+Let's look at the number n!
+
+81
+00:04:45,871 --> 00:04:48,859
+and try to factor it.
+
+82
+00:04:49,009 --> 00:04:51,958
+How many times does 2 appear in it?
+
+83
+00:04:52,108 --> 00:04:54,002
+That's fairly easy:
+
+84
+00:04:54,152 --> 00:04:57,176
+once for every even number up to n,
+
+85
+00:04:57,326 --> 00:05:00,850
+once more for every number divisible by 4,
+
+86
+00:05:01,000 --> 00:05:02,831
+and so on.
+
+87
+00:05:02,981 --> 00:05:06,086
+What about 3? It's similar,
+
+88
+00:05:06,236 --> 00:05:09,480
+and so on for all the primes up to n.
+
+89
+00:05:09,630 --> 00:05:11,502
+Writing it this way is cumbersome,
+
+90
+00:05:11,652 --> 00:05:14,757
+so we'll use product and sum notation.
+
+91
+00:05:15,703 --> 00:05:19,489
+These are quite large numbers,
+so let's take logs.
+
+92
+00:05:19,639 --> 00:05:21,834
+The log of a product is a sum of logs.
+
+93
+00:05:21,984 --> 00:05:25,150
+We also know how to
+take the log of a power.
+
+94
+00:05:25,300 --> 00:05:29,479
+These integer parts are rather annoying,
+so let's drop them.
+
+95
+00:05:29,629 --> 00:05:31,714
+That will give us an error term,
+
+96
+00:05:31,864 --> 00:05:34,562
+so the equality is no longer exact.
+
+97
+00:05:34,712 --> 00:05:37,775
+Now we can factor out n.
+
+98
+00:05:37,925 --> 00:05:40,021
+We are left with geometric series.
+
+99
+00:05:40,171 --> 00:05:43,879
+You surely remember the
+geometric series formula.
+
+100
+00:05:44,029 --> 00:05:47,907
+We got n times the series of ln p/(p−1).
+
+101
+00:05:48,057 --> 00:05:51,682
+Nothing will happen if
+we replace p−1 with p.
+
+102
+00:05:51,832 --> 00:05:53,695
+We're approximating anyway.
+
+103
+00:05:54,658 --> 00:05:56,819
+What about the other side?
+
+104
+00:05:56,969 --> 00:06:01,078
+A factorial is a product,
+so again its log is a sum.
+
+105
+00:06:01,228 --> 00:06:03,771
+This sum is not so easy to compute,
+
+106
+00:06:03,921 --> 00:06:06,101
+but we can approximate it well.
+
+107
+00:06:06,251 --> 00:06:10,413
+The point is that for 99%
+of the numbers up to n
+
+108
+00:06:10,563 --> 00:06:12,595
+the log is roughly log n.
+
+109
+00:06:12,745 --> 00:06:17,227
+So, quite accurately,
+we can replace it with n ln(n).
+
+110
+00:06:17,377 --> 00:06:19,584
+Now we can cancel n.
+
+111
+00:06:19,734 --> 00:06:25,256
+We got an inexact formula for the
+sum of ln p/p over the primes.
+
+112
+00:06:25,406 --> 00:06:28,852
+And if we work hard enough,
+we can bound its error.
+
+113
+00:06:29,002 --> 00:06:30,808
+This is Mertens' theorem.
+
+114
+00:06:31,738 --> 00:06:35,791
+But how is this related to
+the Prime Number Theorem?
+
+115
+00:06:35,941 --> 00:06:38,192
+Let's go back to the inexact form.
+
+116
+00:06:38,342 --> 00:06:40,347
+There's an ln(n) here.
+
+117
+00:06:40,497 --> 00:06:43,638
+You surely know another series like this.
+
+118
+00:06:43,788 --> 00:06:45,940
+It's the harmonic series.
+
+119
+00:06:46,090 --> 00:06:48,054
+So what did we get?
+
+120
+00:06:48,204 --> 00:06:50,400
+So summing over all natural numbers
+
+121
+00:06:50,550 --> 00:06:53,348
+is like summing over the primes only,
+
+122
+00:06:53,498 --> 00:06:56,654
+but giving each prime p the weight ln(p).
+
+123
+00:06:56,804 --> 00:07:02,890
+As if the primes around p were ln(p)
+times sparser than the integers,
+
+124
+00:07:03,040 --> 00:07:07,546
+and so they have to be counted with more
+weight to balance their contribution.
+
+125
+00:07:07,696 --> 00:07:11,382
+But this is exactly what the
+Prime Number Theorem says.
+
+126
+00:07:11,541 --> 00:07:16,128
+Well, this doesn't really
+prove the Prime Number Theorem,
+
+127
+00:07:16,278 --> 00:07:18,448
+since it only tells us about averages.
+
+128
+00:07:18,598 --> 00:07:22,383
+There could be regions with
+significantly fewer primes,
+
+129
+00:07:22,533 --> 00:07:25,309
+and regions with significantly more.
+
+130
+00:07:25,459 --> 00:07:28,009
+But it gives us a sense of it.
+
+131
+00:07:28,159 --> 00:07:33,254
+In fact, it yields the following weak
+version of the Prime Number Theorem:
+
+132
+00:07:34,155 --> 00:07:37,659
+If the limit in the Prime
+Number Theorem exists,
+
+133
+00:07:37,809 --> 00:07:39,935
+then it equals 1.
+
+134
+00:07:40,085 --> 00:07:42,140
+Why is this true?
+
+135
+00:07:42,290 --> 00:07:46,684
+Because if the limit is not 1,
+say it equals a number a,
+
+136
+00:07:46,834 --> 00:07:51,665
+it easily follows that the harmonic
+series is about a times Mertens' series,
+
+137
+00:07:51,665 --> 00:07:56,538
+contradicting Mertens' theorem.
+
+138
+00:07:58,038 --> 00:08:00,177
+What else would you like to hear about?
+
+139
+00:08:00,327 --> 00:08:02,149
+Chebyshev's proof?
+
+140
+00:08:02,299 --> 00:08:04,689
+The proof of the Prime Number Theorem
+
+141
+00:08:04,689 --> 00:08:09,946
+and its connection to Riemann's zeta
+function and the Riemann Hypothesis?
+
+142
+00:08:10,999 --> 00:08:14,068
+Mertens' theorem, with all the details?
+
+143
+00:08:14,218 --> 00:08:19,295
+Maybe a fun heuristic for why
+the theorem should be true?
+
+144
+00:08:19,445 --> 00:08:21,297
+Or maybe something else entirely?
+
+145
+00:08:21,447 --> 00:08:24,915
+Tell me in the comments.
+

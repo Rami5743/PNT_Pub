@@ -382,6 +382,9 @@
   function build() {
 
     var full = manifest.full;
+    // the whole video in the presenter's own voice, when there is one: first, and the default
+    var voice = manifest.full_voice;
+    if (voice) list.appendChild(button(voice, "full", function () { play(voice, 0, true); }));
     list.appendChild(button(full, "full", function () { play(full, 0, true); }));
     var hint = document.createElement("div");
     hint.className = "hint";
@@ -401,7 +404,7 @@
     });
 
     setLang(lang);
-    play(full, 0, false);
+    play(voice || full, 0, false);
   }
 
   document.querySelectorAll(".langs button").forEach(function (b) {

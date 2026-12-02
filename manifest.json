@@ -505,7 +505,42 @@
         "en": "videos/en/15-what-next.mp4"
       },
       "duration": 28.717,
-      "start": 500.601
+      "start": 500.601,
+      "alts": [
+        {
+          "id": "15-what-next.avo",
+          "number": 15,
+          "title": "עם המרצה (הקלטה 1)",
+          "titles": {
+            "he": "עם המרצה (הקלטה 1)",
+            "en": "With the presenter, take 1 (Hebrew audio)"
+          },
+          "file": "videos/15-what-next.avo.mp4",
+          "duration": 29.061
+        },
+        {
+          "id": "15-what-next.avo2",
+          "number": 15,
+          "title": "עם המרצה (הקלטה 2)",
+          "titles": {
+            "he": "עם המרצה (הקלטה 2)",
+            "en": "With the presenter, take 2 (Hebrew audio)"
+          },
+          "file": "videos/15-what-next.avo2.mp4",
+          "duration": 28.603
+        },
+        {
+          "id": "15-what-next.avo3",
+          "number": 15,
+          "title": "עם המרצה (הקלטה 3)",
+          "titles": {
+            "he": "עם המרצה (הקלטה 3)",
+            "en": "With the presenter, take 3 (Hebrew audio)"
+          },
+          "file": "videos/15-what-next.avo3.mp4",
+          "duration": 28.427
+        }
+      ]
     }
   ],
   "languages": [
@@ -517,5 +552,15 @@
       "code": "en",
       "label": "English"
     }
-  ]
+  ],
+  "full_voice": {
+    "id": "pnt-intro.voice",
+    "title": "הסרטון המלא בקול המרצה",
+    "titles": {
+      "he": "הסרטון המלא בקול המרצה",
+      "en": "The full video, in the presenter's voice (Hebrew audio)"
+    },
+    "file": "videos/pnt-intro.voice.mp4",
+    "duration": 505.676
+  }
 }

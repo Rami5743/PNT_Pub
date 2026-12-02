@@ -1,0 +1,34 @@
+1
+00:00:00,800 --> 00:00:02,939
+What else would you like to hear about?
+
+2
+00:00:03,089 --> 00:00:04,911
+Chebyshev's proof?
+
+3
+00:00:05,061 --> 00:00:07,451
+The proof of the Prime Number Theorem
+
+4
+00:00:07,451 --> 00:00:12,708
+and its connection to Riemann's zeta
+function and the Riemann Hypothesis?
+
+5
+00:00:13,761 --> 00:00:16,830
+Mertens' theorem, with all the details?
+
+6
+00:00:16,980 --> 00:00:22,057
+Maybe a fun heuristic for why
+the theorem should be true?
+
+7
+00:00:22,207 --> 00:00:24,059
+Or maybe something else entirely?
+
+8
+00:00:24,209 --> 00:00:27,677
+Tell me in the comments.
+
