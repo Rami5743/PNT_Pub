@@ -116,6 +116,8 @@
   nav .hint { color: var(--muted); font-size: 0.8rem; padding: 4px 10px 8px; }
   nav button.alt { padding-inline-start: 34px; font-size: 0.88rem; opacity: 0.9; }
   nav button.alt .num::before { content: "\21B3"; margin-inline-end: 4px; }
+  /* the versions in the presenter's own voice are in Hebrew: not on the English page */
+  html[lang="en"] nav .he-only { display: none; }
   .bar .toggle { display: inline-flex; align-items: center; gap: 6px; cursor: pointer; }
   .error { color: #e08a7a; }
 </style>
@@ -342,6 +344,13 @@
       var hint = list.querySelector(".hint");
       if (hint) hint.textContent = t("scenes");
     }
+    // a version in the presenter's Hebrew voice has no English one: the English
+    // page plays the video (or the scene) it is a version of
+    if (lang === "en" && current && current._base) {
+      wantedSubs = lang;
+      play(current._base, 0, !video.paused);
+      return;
+    }
     showTitle();
     showDownloads();
     // the same moment, in the version of the new language
@@ -375,7 +384,12 @@
       '<span class="time">' + clock(entry.duration) + "</span>";
     b._entry = entry;
     b.querySelector(".title").textContent = titleOf(entry);
-    b.addEventListener("click", onClick);
+    b.addEventListener("click", function (e) {
+      onClick(e);
+      // after a mouse click the focus leaves the button, so that space and
+      // Enter go on to pause and play (below), not to choose it again
+      if (e.detail > 0) b.blur();
+    });
     return b;
   }
 
@@ -384,7 +398,10 @@
     var full = manifest.full;
     // the whole video in the presenter's own voice, when there is one: first, and the default
     var voice = manifest.full_voice;
-    if (voice) list.appendChild(button(voice, "full", function () { play(voice, 0, true); }));
+    if (voice) {
+      voice._base = full;
+      list.appendChild(button(voice, "full he-only", function () { play(voice, 0, true); }));
+    }
     list.appendChild(button(full, "full", function () { play(full, 0, true); }));
     var hint = document.createElement("div");
     hint.className = "hint";
@@ -394,7 +411,8 @@
       list.appendChild(button(scene, "", function () { play(scene, 0, true); }));
       // other versions of the scene, offered beside it
       (scene.alts || []).forEach(function (alt) {
-        list.appendChild(button(alt, "alt", function () { play(alt, 0, true); }));
+        alt._base = scene;
+        list.appendChild(button(alt, "alt he-only", function () { play(alt, 0, true); }));
       });
     });
 
@@ -404,7 +422,7 @@
     });
 
     setLang(lang);
-    play(voice || full, 0, false);
+    play(lang === "en" ? full : (voice || full), 0, false);
   }
 
   document.querySelectorAll(".langs button").forEach(function (b) {
@@ -414,6 +432,17 @@
     });
   });
   setLang(lang);
+
+  // Space or Enter pauses and plays, wherever the focus is, except on a control
+  // that uses the key itself (a button reached with Tab, the subtitle menu, a checkbox).
+  document.addEventListener("keydown", function (e) {
+    if (e.key !== " " && e.key !== "Enter") return;
+    if (e.altKey || e.ctrlKey || e.metaKey) return;
+    var tag = e.target && e.target.tagName;
+    if (tag === "BUTTON" || tag === "SELECT" || tag === "INPUT" || tag === "TEXTAREA" || tag === "A") return;
+    e.preventDefault();
+    if (video.paused) video.play().catch(function () {}); else video.pause();
+  });
 
   fetch("manifest.json")
     .then(function (r) { if (!r.ok) throw new Error(r.status); return r.json(); })
