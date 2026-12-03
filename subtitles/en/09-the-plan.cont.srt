@@ -1,0 +1,31 @@
+1
+00:00:00,800 --> 00:00:02,060
+We won't prove the theorem now,
+
+2
+00:00:02,060 --> 00:00:05,220
+nor will we talk about
+Riemann's revolutionary ideas,
+
+3
+00:00:05,340 --> 00:00:10,080
+we won't even explain Chebyshev's proof,
+although it isn't complicated.
+
+4
+00:00:11,760 --> 00:00:15,060
+Instead, we'll prove a theorem of Mertens,
+
+5
+00:00:15,180 --> 00:00:17,480
+which doesn't imply the theorem,
+
+6
+00:00:17,600 --> 00:00:19,274
+but certainly makes a
+
+7
+00:00:19,274 --> 00:00:23,060
+convincing case that the Prime
+Number Theorem should be true.
+

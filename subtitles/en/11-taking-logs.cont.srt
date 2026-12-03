@@ -1,0 +1,51 @@
+1
+00:00:00,800 --> 00:00:04,140
+These are quite large numbers,
+so let's take logs.
+
+2
+00:00:04,260 --> 00:00:06,360
+The log of a product
+is the sum of the logs,
+
+3
+00:00:06,480 --> 00:00:09,760
+and we also know how to
+take the log of a power.
+
+4
+00:00:10,940 --> 00:00:14,820
+These integer parts are a bit annoying,
+so let's drop them,
+
+5
+00:00:14,940 --> 00:00:17,820
+which of course contributes an error term,
+
+6
+00:00:17,940 --> 00:00:20,200
+so the equality is no longer exact.
+
+7
+00:00:21,240 --> 00:00:24,620
+Now we can factor out n.
+
+8
+00:00:25,460 --> 00:00:27,840
+These things are geometric series,
+
+9
+00:00:27,960 --> 00:00:30,040
+and we know the formula
+for geometric series.
+
+10
+00:00:30,160 --> 00:00:34,560
+So we got n times the
+series of ln p/(p−1).
+
+11
+00:00:34,680 --> 00:00:39,500
+Nothing will happen if we replace p−1
+with p, since we're approximating anyway.
+

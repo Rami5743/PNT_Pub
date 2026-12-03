@@ -1,0 +1,67 @@
+1
+00:00:00,800 --> 00:00:01,760
+This looks great on the graph,
+
+2
+00:00:01,820 --> 00:00:05,560
+but how do we know it is a real phenomenon
+that really goes on to infinity,
+
+3
+00:00:05,680 --> 00:00:10,680
+and not something that depends on
+the range and the picture we chose?
+
+4
+00:00:12,200 --> 00:00:13,940
+How do we prove it?
+
+5
+00:00:14,060 --> 00:00:18,060
+And come to think of it,
+what on earth needs to be proved here?
+
+6
+00:00:19,040 --> 00:00:22,540
+Well, the last question
+is fairly easy to answer.
+
+7
+00:00:22,960 --> 00:00:27,820
+We want to compare our function
+with the function ln(n).
+
+8
+00:00:27,940 --> 00:00:31,940
+One way to do this is to take their ratio.
+
+9
+00:00:32,060 --> 00:00:36,220
+And we want to say that this
+ratio is very close to 1.
+
+10
+00:00:36,600 --> 00:00:41,700
+When n is small, our statistics are not
+very good, and there can be a deviation.
+
+11
+00:00:43,740 --> 00:00:48,220
+But as n grows,
+the deviation tends to vanish.
+
+12
+00:00:48,340 --> 00:00:51,040
+That's exactly what
+limits were invented for.
+
+13
+00:00:51,460 --> 00:00:54,480
+So our claim is really
+that the limit is 1.
+
+14
+00:00:55,180 --> 00:00:59,080
+And of course, as we said before,
+the same can be said for any percentage.
+

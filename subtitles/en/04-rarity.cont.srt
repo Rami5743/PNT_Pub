@@ -1,0 +1,27 @@
+1
+00:00:00,800 --> 00:00:02,440
+We see in the graph
+that it is quite small.
+
+2
+00:00:02,560 --> 00:00:07,100
+It's not convenient to see
+things about small numbers.
+
+3
+00:00:07,240 --> 00:00:10,920
+So instead we'll talk about 1/p₁%(n).
+
+4
+00:00:11,260 --> 00:00:13,520
+Let's call this function r₁%(n),
+
+5
+00:00:13,640 --> 00:00:18,240
+the "rarity" of prime numbers around n.
+
+6
+00:00:18,820 --> 00:00:21,980
+We see that this function increases,
+but rather slowly.
+

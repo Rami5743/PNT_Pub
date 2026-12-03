@@ -1,0 +1,18 @@
+1
+00:00:00,800 --> 00:00:02,840
+And the choice of one
+percent was rather arbitrary,
+
+2
+00:00:02,900 --> 00:00:06,820
+we could take any other percentage
+and get a similar result.
+
+3
+00:00:07,040 --> 00:00:09,300
+A 5% window,
+
+4
+00:00:09,420 --> 00:00:11,340
+a 20% window.
+

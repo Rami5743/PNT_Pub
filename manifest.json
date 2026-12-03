@@ -56,6 +56,21 @@
           },
           "file": "videos/01-a-large-number.avo2.mp4",
           "duration": 50.282
+        },
+        {
+          "id": "01-a-large-number.cont",
+          "number": 1,
+          "title": "הקראה רציפה",
+          "titles": {
+            "he": "הקראה רציפה",
+            "en": "Continuous reading (Hebrew audio)"
+          },
+          "file": "videos/01-a-large-number.cont.mp4",
+          "duration": 51.3,
+          "subs_note": {
+            "he": "הקראה רציפה",
+            "en": "continuous reading"
+          }
         }
       ]
     },
@@ -85,6 +100,21 @@
           },
           "file": "videos/02-counting.avo.mp4",
           "duration": 21.583
+        },
+        {
+          "id": "02-counting.cont",
+          "number": 2,
+          "title": "הקראה רציפה",
+          "titles": {
+            "he": "הקראה רציפה",
+            "en": "Continuous reading (Hebrew audio)"
+          },
+          "file": "videos/02-counting.cont.mp4",
+          "duration": 19.783,
+          "subs_note": {
+            "he": "הקראה רציפה",
+            "en": "continuous reading"
+          }
         }
       ]
     },
@@ -125,6 +155,21 @@
           },
           "file": "videos/03-sliding-window.avo2.mp4",
           "duration": 37.6
+        },
+        {
+          "id": "03-sliding-window.cont",
+          "number": 3,
+          "title": "הקראה רציפה",
+          "titles": {
+            "he": "הקראה רציפה",
+            "en": "Continuous reading (Hebrew audio)"
+          },
+          "file": "videos/03-sliding-window.cont.mp4",
+          "duration": 39.95,
+          "subs_note": {
+            "he": "הקראה רציפה",
+            "en": "continuous reading"
+          }
         }
       ]
     },
@@ -154,6 +199,21 @@
           },
           "file": "videos/04-rarity.avo.mp4",
           "duration": 23.433
+        },
+        {
+          "id": "04-rarity.cont",
+          "number": 4,
+          "title": "הקראה רציפה",
+          "titles": {
+            "he": "הקראה רציפה",
+            "en": "Continuous reading (Hebrew audio)"
+          },
+          "file": "videos/04-rarity.cont.mp4",
+          "duration": 22.267,
+          "subs_note": {
+            "he": "הקראה רציפה",
+            "en": "continuous reading"
+          }
         }
       ]
     },
@@ -183,6 +243,21 @@
           },
           "file": "videos/05-log-scale.avo.mp4",
           "duration": 23.8
+        },
+        {
+          "id": "05-log-scale.cont",
+          "number": 5,
+          "title": "הקראה רציפה",
+          "titles": {
+            "he": "הקראה רציפה",
+            "en": "Continuous reading (Hebrew audio)"
+          },
+          "file": "videos/05-log-scale.cont.mp4",
+          "duration": 23.7,
+          "subs_note": {
+            "he": "הקראה רציפה",
+            "en": "continuous reading"
+          }
         }
       ]
     },
@@ -212,6 +287,21 @@
           },
           "file": "videos/06-other-percents.avo.mp4",
           "duration": 13.95
+        },
+        {
+          "id": "06-other-percents.cont",
+          "number": 6,
+          "title": "הקראה רציפה",
+          "titles": {
+            "he": "הקראה רציפה",
+            "en": "Continuous reading (Hebrew audio)"
+          },
+          "file": "videos/06-other-percents.cont.mp4",
+          "duration": 11.633,
+          "subs_note": {
+            "he": "הקראה רציפה",
+            "en": "continuous reading"
+          }
         }
       ]
     },
@@ -241,6 +331,21 @@
           },
           "file": "videos/07-the-limit.avo.mp4",
           "duration": 59.483
+        },
+        {
+          "id": "07-the-limit.cont",
+          "number": 7,
+          "title": "הקראה רציפה",
+          "titles": {
+            "he": "הקראה רציפה",
+            "en": "Continuous reading (Hebrew audio)"
+          },
+          "file": "videos/07-the-limit.cont.mp4",
+          "duration": 59.367,
+          "subs_note": {
+            "he": "הקראה רציפה",
+            "en": "continuous reading"
+          }
         }
       ]
     },
@@ -281,6 +386,21 @@
           },
           "file": "videos/08-history.avo2.mp4",
           "duration": 41.6
+        },
+        {
+          "id": "08-history.cont",
+          "number": 8,
+          "title": "הקראה רציפה",
+          "titles": {
+            "he": "הקראה רציפה",
+            "en": "Continuous reading (Hebrew audio)"
+          },
+          "file": "videos/08-history.cont.mp4",
+          "duration": 44.183,
+          "subs_note": {
+            "he": "הקראה רציפה",
+            "en": "continuous reading"
+          }
         }
       ]
     },
@@ -321,6 +441,21 @@
           },
           "file": "videos/09-the-plan.avo2.mp4",
           "duration": 23.733
+        },
+        {
+          "id": "09-the-plan.cont",
+          "number": 9,
+          "title": "הקראה רציפה",
+          "titles": {
+            "he": "הקראה רציפה",
+            "en": "Continuous reading (Hebrew audio)"
+          },
+          "file": "videos/09-the-plan.cont.mp4",
+          "duration": 24.6,
+          "subs_note": {
+            "he": "הקראה רציפה",
+            "en": "continuous reading"
+          }
         }
       ]
     },
@@ -350,6 +485,21 @@
           },
           "file": "videos/10-factorial.avo.mp4",
           "duration": 33.317
+        },
+        {
+          "id": "10-factorial.cont",
+          "number": 10,
+          "title": "הקראה רציפה",
+          "titles": {
+            "he": "הקראה רציפה",
+            "en": "Continuous reading (Hebrew audio)"
+          },
+          "file": "videos/10-factorial.cont.mp4",
+          "duration": 32.583,
+          "subs_note": {
+            "he": "הקראה רציפה",
+            "en": "continuous reading"
+          }
         }
       ]
     },
@@ -379,6 +529,21 @@
           },
           "file": "videos/11-taking-logs.avo.mp4",
           "duration": 40.033
+        },
+        {
+          "id": "11-taking-logs.cont",
+          "number": 11,
+          "title": "הקראה רציפה",
+          "titles": {
+            "he": "הקראה רציפה",
+            "en": "Continuous reading (Hebrew audio)"
+          },
+          "file": "videos/11-taking-logs.cont.mp4",
+          "duration": 39.8,
+          "subs_note": {
+            "he": "הקראה רציפה",
+            "en": "continuous reading"
+          }
         }
       ]
     },
@@ -419,6 +584,21 @@
           },
           "file": "videos/12-mertens.avo2.mp4",
           "duration": 38.083
+        },
+        {
+          "id": "12-mertens.cont",
+          "number": 12,
+          "title": "הקראה רציפה",
+          "titles": {
+            "he": "הקראה רציפה",
+            "en": "Continuous reading (Hebrew audio)"
+          },
+          "file": "videos/12-mertens.cont.mp4",
+          "duration": 42.55,
+          "subs_note": {
+            "he": "הקראה רציפה",
+            "en": "continuous reading"
+          }
         }
       ]
     },
@@ -448,6 +628,21 @@
           },
           "file": "videos/13-harmonic.avo.mp4",
           "duration": 64.683
+        },
+        {
+          "id": "13-harmonic.cont",
+          "number": 13,
+          "title": "הקראה רציפה",
+          "titles": {
+            "he": "הקראה רציפה",
+            "en": "Continuous reading (Hebrew audio)"
+          },
+          "file": "videos/13-harmonic.cont.mp4",
+          "duration": 64.517,
+          "subs_note": {
+            "he": "הקראה רציפה",
+            "en": "continuous reading"
+          }
         }
       ]
     },
@@ -488,6 +683,21 @@
           },
           "file": "videos/14-weak-pnt.avo2.mp4",
           "duration": 24.367
+        },
+        {
+          "id": "14-weak-pnt.cont",
+          "number": 14,
+          "title": "הקראה רציפה",
+          "titles": {
+            "he": "הקראה רציפה",
+            "en": "Continuous reading (Hebrew audio)"
+          },
+          "file": "videos/14-weak-pnt.cont.mp4",
+          "duration": 26.483,
+          "subs_note": {
+            "he": "הקראה רציפה",
+            "en": "continuous reading"
+          }
         }
       ]
     },
@@ -539,6 +749,21 @@
           },
           "file": "videos/15-what-next.avo3.mp4",
           "duration": 28.427
+        },
+        {
+          "id": "15-what-next.cont",
+          "number": 15,
+          "title": "הקראה רציפה",
+          "titles": {
+            "he": "הקראה רציפה",
+            "en": "Continuous reading (Hebrew audio)"
+          },
+          "file": "videos/15-what-next.cont.mp4",
+          "duration": 36.49,
+          "subs_note": {
+            "he": "הקראה רציפה",
+            "en": "continuous reading"
+          }
         }
       ]
     }
@@ -562,5 +787,19 @@
     },
     "file": "videos/pnt-intro.voice.mp4",
     "duration": 505.676
+  },
+  "full_cont": {
+    "id": "pnt-intro.cont",
+    "title": "הסרטון המלא בהקראה רציפה",
+    "titles": {
+      "he": "הסרטון המלא בהקראה רציפה",
+      "en": "The full video, continuous reading (Hebrew audio)"
+    },
+    "file": "videos/pnt-intro.cont.mp4",
+    "duration": 512.2,
+    "subs_note": {
+      "he": "הקראה רציפה",
+      "en": "continuous reading"
+    }
   }
 }

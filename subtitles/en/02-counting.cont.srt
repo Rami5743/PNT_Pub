@@ -1,0 +1,28 @@
+1
+00:00:00,800 --> 00:00:03,780
+We have a computer,
+this is not a very hard question.
+
+2
+00:00:03,900 --> 00:00:07,720
+We just need to count how many
+primes there are in this range
+
+3
+00:00:07,840 --> 00:00:10,180
+and divide by the size of the range.
+
+4
+00:00:11,740 --> 00:00:13,740
+Well, we got an answer.
+
+5
+00:00:14,340 --> 00:00:15,840
+This wasn't a very
+informative question either,
+
+6
+00:00:15,840 --> 00:00:19,500
+we asked about a specific number
+and got a specific answer.
+

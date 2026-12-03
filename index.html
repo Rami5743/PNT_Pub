@@ -282,13 +282,15 @@
         var track = document.createElement("track");
         track.kind = "subtitles";
         track.srclang = f.lang.code;
-        track.label = f.lang.label;
+        // a version with its own subtitles names them (the continuous reading)
+        var note = entry.subs_note && (entry.subs_note[f.lang.code] || entry.subs_note.he);
+        track.label = f.lang.label + (note ? " — " + note : "");
         track.src = f.url;
         track.addEventListener("load", applyPosition);
         video.appendChild(track);
         var opt = document.createElement("option");
         opt.value = f.lang.code;
-        opt.textContent = f.lang.label;
+        opt.textContent = track.label;
         subsSelect.appendChild(opt);
         currentFound.push(f.lang);
       });
@@ -401,6 +403,11 @@
     if (voice) {
       voice._base = full;
       list.appendChild(button(voice, "full he-only", function () { play(voice, 0, true); }));
+    }
+    var cont = manifest.full_cont;
+    if (cont) {
+      cont._base = full;
+      list.appendChild(button(cont, "full he-only", function () { play(cont, 0, true); }));
     }
     list.appendChild(button(full, "full", function () { play(full, 0, true); }));
     var hint = document.createElement("div");

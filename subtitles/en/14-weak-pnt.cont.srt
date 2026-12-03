@@ -1,0 +1,35 @@
+1
+00:00:00,800 --> 00:00:04,080
+If the limit in the Prime
+Number Theorem exists,
+
+2
+00:00:04,200 --> 00:00:06,180
+then it equals 1.
+
+3
+00:00:08,760 --> 00:00:09,560
+Why is this true?
+
+4
+00:00:09,680 --> 00:00:11,844
+Let's suppose the limit
+equals some other number,
+
+5
+00:00:11,844 --> 00:00:14,500
+call it a, suppose it is not 1.
+
+6
+00:00:14,620 --> 00:00:16,862
+Then it easily follows that the
+
+7
+00:00:16,862 --> 00:00:21,140
+harmonic series is about
+a times Mertens' series.
+
+8
+00:00:21,260 --> 00:00:24,440
+But this contradicts Mertens' theorem.
+
