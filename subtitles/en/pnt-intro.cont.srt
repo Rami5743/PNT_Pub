@@ -368,293 +368,293 @@ convincing case that the Prime
 Number Theorem should be true.
 
 82
-00:04:45,132 --> 00:04:47,072
+00:04:51,600 --> 00:04:53,540
 Let's look at the number n!
 
 83
-00:04:47,192 --> 00:04:49,711
+00:04:53,660 --> 00:04:56,179
 Let's try to factor it.
 
 84
-00:04:50,191 --> 00:04:52,268
+00:04:56,659 --> 00:04:58,737
 How many times does 2 appear in it?
 
 85
-00:04:52,448 --> 00:04:54,568
+00:04:58,917 --> 00:05:01,037
 Well, that's fairly easy:
 
 86
-00:04:54,688 --> 00:04:57,328
+00:05:01,157 --> 00:05:03,797
 once for every even number,
 
 87
-00:04:57,448 --> 00:05:01,008
+00:05:03,917 --> 00:05:07,477
 once more for every number divisible by 4.
 
 88
-00:05:01,128 --> 00:05:02,690
+00:05:07,597 --> 00:05:09,158
 And so on.
 
 89
-00:05:02,985 --> 00:05:06,165
+00:05:09,453 --> 00:05:12,633
 What about 3? Well, it's similar here too.
 
 90
-00:05:06,285 --> 00:05:11,683
+00:05:12,753 --> 00:05:18,151
 And so on for all the primes up to n.
 Writing it this way is rather complicated,
 
 91
-00:05:11,803 --> 00:05:14,743
+00:05:18,271 --> 00:05:21,211
 so we'll use product and sum notation.
 
 92
-00:05:15,492 --> 00:05:18,721
+00:05:21,966 --> 00:05:25,195
 These are quite large numbers,
 so let's take logs.
 
 93
-00:05:18,841 --> 00:05:20,941
+00:05:25,315 --> 00:05:27,415
 The log of a product
 is the sum of the logs,
 
 94
-00:05:21,061 --> 00:05:23,781
+00:05:27,535 --> 00:05:30,255
 and we also know how to
 take the log of a power.
 
 95
-00:05:24,372 --> 00:05:28,252
+00:05:30,846 --> 00:05:34,726
 These integer parts are a bit annoying,
 so let's drop them,
 
 96
-00:05:28,372 --> 00:05:31,252
+00:05:34,846 --> 00:05:37,726
 which of course contributes an error term,
 
 97
-00:05:31,372 --> 00:05:33,300
+00:05:37,846 --> 00:05:39,774
 so the equality is no longer exact.
 
 98
-00:05:33,740 --> 00:05:37,101
+00:05:40,214 --> 00:05:43,575
 Now we can factor out n.
 
 99
-00:05:37,941 --> 00:05:40,321
+00:05:44,415 --> 00:05:46,795
 These things are geometric series,
 
 100
-00:05:40,441 --> 00:05:42,521
+00:05:46,915 --> 00:05:48,995
 and we know the formula
 for geometric series.
 
 101
-00:05:42,641 --> 00:05:47,041
+00:05:49,115 --> 00:05:53,515
 So we got n times the
 series of ln p/(p−1).
 
 102
-00:05:47,161 --> 00:05:51,981
+00:05:53,635 --> 00:05:58,455
 Nothing will happen if we replace p−1
 with p, since we're approximating anyway.
 
 103
-00:05:52,929 --> 00:05:55,313
+00:05:59,403 --> 00:06:01,787
 What about the other side?
 
 104
-00:05:55,836 --> 00:06:00,676
+00:06:02,310 --> 00:06:07,150
 A factorial is again a product,
 so again we get a sum of logs.
 
 105
-00:06:00,796 --> 00:06:04,636
+00:06:07,270 --> 00:06:11,110
 This sum is not so easy to compute,
 but we can approximate it well.
 
 106
-00:06:04,756 --> 00:06:08,476
+00:06:11,230 --> 00:06:14,950
 The point is that for 99%
 of the numbers up to n,
 
 107
-00:06:08,596 --> 00:06:11,333
+00:06:15,070 --> 00:06:17,807
 their log is roughly log n.
 
 108
-00:06:11,593 --> 00:06:16,853
+00:06:18,067 --> 00:06:23,327
 So, quite accurately,
 we can replace the sum with n times ln(n).
 
 109
-00:06:16,973 --> 00:06:19,193
+00:06:23,447 --> 00:06:25,667
 Now we can cancel n,
 
 110
-00:06:19,313 --> 00:06:25,113
+00:06:25,787 --> 00:06:31,587
 and we got an inexact formula for
 the sum of ln p/p over the primes.
 
 111
-00:06:25,593 --> 00:06:28,453
+00:06:32,067 --> 00:06:34,927
 And if we work hard enough,
 we can also bound its error.
 
 112
-00:06:28,573 --> 00:06:30,413
+00:06:35,047 --> 00:06:36,887
 And this is Mertens' theorem.
 
 113
-00:06:30,898 --> 00:06:34,858
+00:06:37,372 --> 00:06:41,332
 But how is this related to
 the Prime Number Theorem?
 
 114
-00:06:35,018 --> 00:06:38,118
+00:06:41,492 --> 00:06:44,592
 So let's go back to the inexact form.
 
 115
-00:06:38,238 --> 00:06:40,078
+00:06:44,712 --> 00:06:46,552
 We have ln(n).
 
 116
-00:06:40,198 --> 00:06:42,338
+00:06:46,672 --> 00:06:48,812
 You surely know a series
 that behaves like this,
 
 117
-00:06:42,458 --> 00:06:44,509
+00:06:48,932 --> 00:06:50,983
 and it is exactly the harmonic series.
 
 118
-00:06:45,354 --> 00:06:46,774
+00:06:51,828 --> 00:06:53,248
 So what did we get?
 
 119
-00:06:46,894 --> 00:06:51,154
+00:06:53,368 --> 00:06:57,628
 That summing over all natural numbers
 is like summing over the primes only,
 
 120
-00:06:51,274 --> 00:06:55,434
+00:06:57,748 --> 00:07:01,908
 but giving each prime p the weight ln(p).
 
 121
-00:06:55,674 --> 00:07:00,998
+00:07:02,148 --> 00:07:07,472
 As if the primes around p were ln(p)
 times sparser than the integers,
 
 122
-00:07:00,998 --> 00:07:06,208
+00:07:07,472 --> 00:07:12,682
 so their weight has to be increased
 to balance their contribution.
 
 123
-00:07:07,046 --> 00:07:09,968
+00:07:13,520 --> 00:07:16,442
 And this is exactly what the
 Prime Number Theorem says.
 
 124
-00:07:10,894 --> 00:07:15,134
+00:07:17,368 --> 00:07:21,608
 Well, this doesn't really
 prove the Prime Number Theorem,
 
 125
-00:07:15,594 --> 00:07:16,974
+00:07:22,068 --> 00:07:23,448
 since it only gives us
 information on average.
 
 126
-00:07:17,094 --> 00:07:20,632
+00:07:23,568 --> 00:07:27,106
 There could be long
 stretches with few primes,
 
 127
-00:07:20,632 --> 00:07:24,397
+00:07:27,106 --> 00:07:30,871
 and then long stretches with more primes.
 
 128
-00:07:24,517 --> 00:07:26,737
+00:07:30,991 --> 00:07:33,211
 But it gives us a sense of it.
 
 129
-00:07:26,857 --> 00:07:28,806
+00:07:33,331 --> 00:07:35,280
 In fact, we can deduce from it the
 
 130
-00:07:28,806 --> 00:07:31,857
+00:07:35,280 --> 00:07:38,331
 following weak version of
 the Prime Number Theorem.
 
 131
-00:07:32,946 --> 00:07:36,226
+00:07:39,420 --> 00:07:42,700
 If the limit in the Prime
 Number Theorem exists,
 
 132
-00:07:36,346 --> 00:07:37,823
+00:07:42,820 --> 00:07:44,297
 then it equals 1.
 
 133
-00:07:38,650 --> 00:07:39,450
+00:07:45,124 --> 00:07:45,924
 Why is this true?
 
 134
-00:07:39,570 --> 00:07:41,734
+00:07:46,044 --> 00:07:48,208
 Let's suppose the limit
 equals some other number,
 
 135
-00:07:41,734 --> 00:07:44,390
+00:07:48,208 --> 00:07:50,864
 call it a, suppose it is not 1.
 
 136
-00:07:44,510 --> 00:07:46,752
+00:07:50,984 --> 00:07:53,226
 Then it easily follows that the
 
 137
-00:07:46,752 --> 00:07:50,642
+00:07:53,226 --> 00:07:57,116
 harmonic series is about
 a times Mertens' series.
 
 138
-00:07:50,747 --> 00:07:53,655
+00:07:57,221 --> 00:08:00,129
 But this contradicts Mertens' theorem.
 
 139
-00:07:56,496 --> 00:07:58,176
+00:08:02,970 --> 00:08:04,650
 What else would you like to hear about?
 
 140
-00:07:58,296 --> 00:08:00,136
+00:08:04,770 --> 00:08:06,610
 Chebyshev's proof?
 
 141
-00:08:00,256 --> 00:08:02,834
+00:08:06,730 --> 00:08:09,308
 The proof of the Prime
 Number Theorem and its
 
 142
-00:08:02,834 --> 00:08:07,256
+00:08:09,308 --> 00:08:13,730
 connection to the Riemann Hypothesis
 and Riemann's zeta function?
 
 143
-00:08:10,516 --> 00:08:13,916
+00:08:16,990 --> 00:08:20,390
 Or maybe Mertens' theorem,
 with all the details?
 
 144
-00:08:14,036 --> 00:08:18,956
+00:08:20,510 --> 00:08:25,430
 Or maybe even a fun heuristic for why
 the Prime Number Theorem should be true?
 
 145
-00:08:19,076 --> 00:08:20,696
+00:08:25,550 --> 00:08:27,170
 Or maybe something else entirely?
 
 146
-00:08:20,816 --> 00:08:23,036
+00:08:27,290 --> 00:08:29,510
 Tell me in the comments.
 

@@ -826,7 +826,7 @@
       "en": "The full video, in the presenter's voice (Hebrew audio)"
     },
     "file": "videos/pnt-intro.voice.mp4",
-    "duration": 505.676
+    "duration": 511.883
   },
   "full_cont": {
     "id": "pnt-intro.cont",
@@ -836,7 +836,7 @@
       "en": "The full video, continuous reading (Hebrew audio)"
     },
     "file": "videos/pnt-intro.cont.mp4",
-    "duration": 505.1,
+    "duration": 511.574,
     "subs_note": {
       "he": "הקראה רציפה",
       "en": "continuous reading"
