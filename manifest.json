@@ -16,7 +16,7 @@
       "he": "videos/pnt-intro.mp4",
       "en": "videos/en/pnt-intro.mp4"
     },
-    "duration": 529.338
+    "duration": 535.538
   },
   "scenes": [
     {
@@ -417,7 +417,7 @@
         "he": "videos/09-the-plan.mp4",
         "en": "videos/en/09-the-plan.mp4"
       },
-      "duration": 23.45,
+      "duration": 23.767,
       "start": 276.084,
       "alts": [
         {
@@ -460,6 +460,46 @@
       ]
     },
     {
+      "id": "09b-logo",
+      "number": 0,
+      "title": "לוגו",
+      "titles": {
+        "he": "לוגו",
+        "en": "Logo"
+      },
+      "file": "videos/09b-logo.mp4",
+      "files": {
+        "he": "videos/09b-logo.mp4",
+        "en": "videos/en/09b-logo.mp4"
+      },
+      "duration": 5.8,
+      "start": 299.851,
+      "alts": [
+        {
+          "id": "09b-logo.tech",
+          "number": 0,
+          "title": "מוזיקה: טכנולוגיה",
+          "titles": {
+            "he": "מוזיקה: טכנולוגיה",
+            "en": "Music: technology"
+          },
+          "file": "videos/09b-logo.tech.mp4",
+          "duration": 5.9
+        },
+        {
+          "id": "09b-logo.piano",
+          "number": 0,
+          "title": "מוזיקה: פסנתר מינימליסטי",
+          "titles": {
+            "he": "מוזיקה: פסנתר מינימליסטי",
+            "en": "Music: minimal piano"
+          },
+          "file": "videos/09b-logo.piano.mp4",
+          "duration": 5.9
+        }
+      ]
+    },
+    {
       "id": "10-factorial",
       "number": 10,
       "title": "עצרת",
@@ -472,8 +512,8 @@
         "he": "videos/10-factorial.mp4",
         "en": "videos/en/10-factorial.mp4"
       },
-      "duration": 33.017,
-      "start": 299.534,
+      "duration": 33.1,
+      "start": 305.651,
       "alts": [
         {
           "id": "10-factorial.avo",
@@ -517,7 +557,7 @@
         "en": "videos/en/11-taking-logs.mp4"
       },
       "duration": 40.75,
-      "start": 332.551,
+      "start": 338.751,
       "alts": [
         {
           "id": "11-taking-logs.avo",
@@ -561,7 +601,7 @@
         "en": "videos/en/12-mertens.mp4"
       },
       "duration": 38.5,
-      "start": 373.301,
+      "start": 379.501,
       "alts": [
         {
           "id": "12-mertens.avo",
@@ -616,7 +656,7 @@
         "en": "videos/en/13-harmonic.mp4"
       },
       "duration": 65.967,
-      "start": 411.801,
+      "start": 418.001,
       "alts": [
         {
           "id": "13-harmonic.avo",
@@ -660,7 +700,7 @@
         "en": "videos/en/14-weak-pnt.mp4"
       },
       "duration": 22.833,
-      "start": 477.768,
+      "start": 483.968,
       "alts": [
         {
           "id": "14-weak-pnt.avo",
@@ -715,7 +755,7 @@
         "en": "videos/en/15-what-next.mp4"
       },
       "duration": 28.717,
-      "start": 500.601,
+      "start": 506.801,
       "alts": [
         {
           "id": "15-what-next.avo",
@@ -759,7 +799,7 @@
             "en": "Continuous reading (Hebrew audio)"
           },
           "file": "videos/15-what-next.cont.mp4",
-          "duration": 36.49,
+          "duration": 29.39,
           "subs_note": {
             "he": "הקראה רציפה",
             "en": "continuous reading"
@@ -796,7 +836,7 @@
       "en": "The full video, continuous reading (Hebrew audio)"
     },
     "file": "videos/pnt-intro.cont.mp4",
-    "duration": 512.2,
+    "duration": 505.1,
     "subs_note": {
       "he": "הקראה רציפה",
       "en": "continuous reading"
